@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dönts Helyettem</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎲 Dönts Helyettem 🎲</h1>
+
+    <section class="card">
+
+        <h2>Hozzáadás</h2>
+
+        <input id="name" placeholder="Név">
+        <input id="category" placeholder="Kategória">
+
+        <button onclick="addItem()">
+            Hozzáadás
+        </button>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Generálás</h2>
+
+        <input
+            id="rollCategory"
+            placeholder="Kategória"
+        >
+
+        <button onclick="rollItem()">
+            Generálás
+        </button>
+
+        <h3 id="result">
+            —
+        </h3>
+
+    </section>
+
+    <section class="card" style="text-align: center;">
+
+        <button onclick="window.location.href='/item_list'" style="width: 100%; padding: 10px; font-size: 16px; font-weight: bold;">
+            Lista
+        </button>
+
+    </section>
+
+</div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>

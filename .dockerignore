@@ -1,0 +1,9 @@
+.venv
+.git
+__pycache__
+*.pyc
+.vscode
+
+/data/data.json
+Dokcerfile
+docker-compose.yml
